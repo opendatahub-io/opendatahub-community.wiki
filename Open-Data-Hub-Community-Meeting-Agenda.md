@@ -10,7 +10,8 @@
 
 ## To Add Agenda Items 
 
-Edit this Wiki page and place your items under the "Agenda" title for the specific meeting. If you do not see an "Edit" button please request access to the Open Data Hub Community project. For help refer to [gitlab instruction](https://docs.gitlab.com/ee/user/project/members/#project-membership-and-requesting-access) on requesting access to a project.
+Edit this Wiki page and place your items under the "Agenda" title for the specific meeting. If you do not see an "Edit" button please request access to the Open Data Hub Community project. 
+
 -----------------------------
 ## Meetings
 
