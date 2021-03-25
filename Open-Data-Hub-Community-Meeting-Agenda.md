@@ -46,7 +46,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 - New Documentation on JH Custom Notebooks
 - Updated Argo release to [2.12.15](https://github.com/opendatahub-io/odh-manifests/pull/208)
 2. ODH on [MOC](https://odh-dashboard-opf-dashboard.apps.cnv.massopen.cloud/) (Marcel)
-slides[Operate_First_-_ODH_Community_Meeting.pdf](uploads/71a97a71e0bc209c2be91dcec19a4e47/Operate_First_-_ODH_Community_Meeting.pdf)
+slides[Operate_First_-_ODH_Community_Meeting.pdf](files/Operate_First_-_ODH_Community_Meeting.pdf)
 
 
 ### Monday  January 11th, 2021
@@ -122,9 +122,9 @@ slides[Operate_First_-_ODH_Community_Meeting.pdf](uploads/71a97a71e0bc209c2be91d
 - Adding ODH operator for openshift-ci [testing](https://github.com/openshift/release/pull/10496)
 - ODH portal and opendatahub.io migration to github
 - New Blog: [From notebooks to pipelines: Using Open Data Hub and Kubeflow on OpenShift](https://developers.redhat.com/blog/2020/07/29/from-notebooks-to-pipelines-using-open-data-hub-and-kubeflow-on-openshift/)
-2. [Kubeflow_Pipelines_on_OCP.pdf](uploads/d6cdbee84f20affe41d45204311a78e0/Kubeflow_Pipelines_on_OCP.pdf) (Juana)
-3. [KubeflowPipelines-Tekton-Dojo.pdf.zip](uploads/4ef17d1b594e29a95e679f770c660167/KubeflowPipelines-Tekton-Dojo.pdf.zip) (Animesh)
-4. [Shared_resources_in_JupyterHub_with_RWX.pdf](uploads/94c2780db917f18a50b6af429fa01e42/Shared_resources_in_JupyterHub_with_RWX.pdf) (Guillaume)
+2. [Kubeflow_Pipelines_on_OCP.pdf](files/Kubeflow_Pipelines_on_OCP.pdf) (Juana)
+3. [KubeflowPipelines-Tekton-Dojo.pdf.zip](files/KubeflowPipelines-Tekton-Dojo.pdf.zip) (Animesh)
+4. [Shared_resources_in_JupyterHub_with_RWX.pdf](files/Shared_resources_in_JupyterHub_with_RWX.pdf) (Guillaume)
 
 
 ### Monday  July 27th, 2020
@@ -189,7 +189,7 @@ Notes: Is it possible to display storage or pvc? This is based on JH used by res
 #### Agenda:
 1. ODH 0.6.0 and 0.6.1 (Landon and Juana)
 Discussion on mixing ODH and KF components and allowing different flavors of kfDef depending on the usecase. Discussion on enabling integration with Red Hat products and making it easier for the user to enable it.
-2. Argo Events (Tom Coufal)[Argo-Events_demo_for_ODH_community.pdf](uploads/fc1e13fe69d2875314b88a1802d75891/Argo-Events_demo_for_ODH_community.pdf)
+2. Argo Events (Tom Coufal)[Argo-Events_demo_for_ODH_community.pdf](files/Argo-Events_demo_for_ODH_community.pdf)
 Many questions on how Argo events compares to Knative events(https://knative.dev/docs/eventing/) and Cloud Events (https://cloudevents.io/). Argo events provides an option to bundle events that was not available in other tools. Next step is to wait for a stable Argo Events 1.0 release.
 
 ### Monday  April 6th, 2020
@@ -203,8 +203,8 @@ Many questions on how Argo events compares to Knative events(https://knative.dev
     a. Data Catalog: Hive Meta Store, Spark SQL Thrift Server, Hue.   
    Last step by end of April, customize KF/kfctl operator submit a PR for OCP OperatorHub Community Operators. The new ODH operator will have two channels: ODH 0.5.x (Ansible), ODH 0.6.x (kfctl).   
     
-2. ODH Roadmap (Vasek) Slides: [ODH_Roadmap__draft_.pdf](uploads/39b75e0eee79a059fffabbf0f38d77cf/ODH_Roadmap__draft_.pdf)   
-3. Airflow (Vedant) Slides: [Airflow_in_OpenDataHub_Demo.pdf](uploads/c18757235d6be9153e2ba319bbedced4/Airflow_in_OpenDataHub_Demo.pdf)   
+2. ODH Roadmap (Vasek) Slides: [ODH_Roadmap__draft_.pdf](files/ODH_Roadmap__draft_.pdf)   
+3. Airflow (Vedant) Slides: [Airflow_in_OpenDataHub_Demo.pdf](files/Airflow_in_OpenDataHub_Demo.pdf)   
 
 
 ### Monday  March 23rd, 2020
