@@ -123,7 +123,7 @@ slides[Operate_First_-_ODH_Community_Meeting.pdf](files/Operate_First_-_ODH_Comm
 - ODH portal and opendatahub.io migration to github
 - New Blog: [From notebooks to pipelines: Using Open Data Hub and Kubeflow on OpenShift](https://developers.redhat.com/blog/2020/07/29/from-notebooks-to-pipelines-using-open-data-hub-and-kubeflow-on-openshift/)
 2. [Kubeflow_Pipelines_on_OCP.pdf](files/Kubeflow_Pipelines_on_OCP.pdf) (Juana)
-3. [KubeflowPipelines-Tekton-Dojo.pdf.zip](files/KubeflowPipelines-Tekton-Dojo.pdf.zip) (Animesh)
+3. [KubeflowPipelines-Tekton-Dojo.pdf](files/KubeflowPipelines-Tekton-Dojo.pdf) (Animesh)
 4. [Shared_resources_in_JupyterHub_with_RWX.pdf](files/Shared_resources_in_JupyterHub_with_RWX.pdf) (Guillaume)
 
 
