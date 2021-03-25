@@ -32,8 +32,8 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 #### Meeting Recording: https://bluejeans.com/s/lO1hesxebeK/
 #### Agenda:
 1. ODH v1.0 update (Landon)
-2. [Kubeflow_Disconnected_-_Notes.pdf](uploads/2dba7ba892d35e66476bee066747998a/Kubeflow_Disconnected_-_Notes.pdf)(Vasek)
-3. Ray ODH demo:https://github.com/erikerlandson/ray-odh-demo (Erik)[Ray-on-ODH-Feb-2021.pdf](uploads/424dde9f76ec69cdf4c8e9ca98eedfd9/Ray-on-ODH-Feb-2021.pdf)
+2. [Kubeflow_Disconnected_-_Notes.pdf](files/Kubeflow_Disconnected_-_Notes.pdf)(Vasek)
+3. Ray ODH demo:https://github.com/erikerlandson/ray-odh-demo (Erik)[Ray-on-ODH-Feb-2021.pdf](files/Ray-on-ODH-Feb-2021.pdf)
 
 ### Monday  January 25th, 2021
 #### Meeting Recording: https://bluejeans.com/s/oCg5iCv4cGj/
