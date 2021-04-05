@@ -19,7 +19,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 #### Meeting Recording: TBD
 #### Agenda:
 1. Github Migration Complete. Community site moved to: https://github.com/opendatahub-io/opendatahub-community
-2. ODH 1.10 Updates:
+2. ODH 1.1.0 Updates:
      * Kubeflow 1.3 waiting for first cut
      * Operator Level 4 (Landon)
      * ODH Dashboard now has OCP oauth in an overlay
