@@ -15,6 +15,20 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 -----------------------------
 ## Meetings
 
+### Monday  April 5th, 2021
+#### Meeting Recording: TBD
+#### Agenda:
+1. Github Migration Complete. Community site moved to: https://github.com/opendatahub-io/opendatahub-community
+2. ODH 1.10 Updates:
+     * Kubeflow 1.3 waiting for first cut
+     * Operator Level 4 (Landon)
+     * ODH Dashboard now has OCP oauth in an overlay
+     * JupyterHub image update, Overlay for setting Postgres password, Allow Groups configuration, Spawner UI updates
+
+3. How Red Hat IT uses ODH to enable Self Service Analytics (Will)
+4. Elyra + Airflow (Alan)
+
+
 ### Monday  March 8th, 2021
 #### Meeting Recording: https://bluejeans.com/s/0dKMAaipmeB/
 #### Agenda:
