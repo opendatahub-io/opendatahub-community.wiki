@@ -16,7 +16,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 ## Meetings
 
 ### Monday  April 5th, 2021
-#### Meeting Recording: TBD
+#### Meeting Recording: https://bluejeans.com/s/MmgAqsArCvr
 #### Agenda:
 1. Github Migration Complete. Community site moved to: https://github.com/opendatahub-io/opendatahub-community
 2. ODH 1.1.0 Updates:
