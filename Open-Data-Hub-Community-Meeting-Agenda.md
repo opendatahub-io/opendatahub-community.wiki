@@ -26,6 +26,13 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 3. All Kubeflow OCP work will be downstream in opendatahub-io
 4. ODH Operator Level 4 and new channel update (Landon)
 5. ODH Z-stream cadence moving to 2weeks.  
+6. ODH new features
+* Trino: An  Open Source project of Starburst Presto, a distributed SQL Analytical database that can integrate with multiple data sources.https://github.com/opendatahub-io/odh-manifests/tree/master/trino
+* Elyra to version 2.2.4
+* Strimzi Kafka Operator to v0.22
+* JupyterHub to v0.2.8
+* OpenShift Pipelines to v1.3.1
+
 
 ### Monday  April 5th, 2021
 #### Meeting Recording: https://bluejeans.com/s/MmgAqsArCvr
