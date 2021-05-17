@@ -15,6 +15,16 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 -----------------------------
 ## Meetings
 
+### Monday  May 17th, 2021
+#### Meeting Recording: TBD
+#### Agenda:
+1. ODH issues migrating to Jira: https://issues.redhat.com/projects/ODH/issues/ODH-380?filter=allopenissues. Action item: please migrate any issue you opened in the next two weeks. Github issues Tab will be disabled.
+2. Kubeflow 1.3 updates
+* Openshift distribution officially part of KF 1.3 release, specifically on OCP 4.5
+* KF 1.3 on OCP 4.6/4.7 has issues documented here: https://github.com/kubeflow/manifests/issues/1867 . WIP PR to address these issues and provide an OCP profile controller image is here: https://github.com/opendatahub-io/kubeflow/pull/1
+3. All Kubeflow OCP work will be downstream in opendatahub-io
+4. ODH Operator Level 4 updates (Landon)
+
 ### Monday  April 5th, 2021
 #### Meeting Recording: https://bluejeans.com/s/MmgAqsArCvr
 #### Agenda:
