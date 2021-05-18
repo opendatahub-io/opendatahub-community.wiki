@@ -16,7 +16,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 ## Meetings
 
 ### Monday  May 17th, 2021
-#### Meeting Recording: TBD
+#### Meeting Recording: https://bluejeans.com/s/_aFDJqz682i/
 #### Agenda:
 1. ODH issues migrating to Jira: https://issues.redhat.com/projects/ODH/issues/ODH-380?filter=allopenissues. Action item: please migrate any issue you opened in the next two weeks. Github issues Tab will be disabled.
 2. Kubeflow 1.3 updates
