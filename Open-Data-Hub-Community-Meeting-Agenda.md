@@ -23,9 +23,9 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 * JH New Spawner UI
 * Superset Upgrade to 1.1.0
 * Updated JH Grafana Dashboard
-3. ODH issues migrating to Jira: https://issues.redhat.com/projects/ODH/
-4. Trino (Maulik)
-5. User Authentication on ODH + KF on OCP (Ricardo) 
+2. ODH issues migrating to Jira: https://issues.redhat.com/projects/ODH/
+3. Trino (Maulik)
+4. User Authentication on ODH + KF on OCP (Ricardo) 
 
 
 ### Monday  May 17th, 2021
