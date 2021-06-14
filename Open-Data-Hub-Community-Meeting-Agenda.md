@@ -14,6 +14,19 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 
 -----------------------------
 ## Meetings
+### Monday  June 14th, 2021
+#### Meeting Recording: TBD
+#### Agenda:
+1. ODH v 1.1.0 release slated for June 17th
+* Waiting on Operator PR: https://github.com/opendatahub-io/opendatahub-operator/pull/126
+* ODH Operator Level 4 and new channel update
+* JH New Spawner UI
+* Superset Upgrade to 1.1.0
+* Updated JH Grafana Dashboard
+3. ODH issues migrating to Jira: https://issues.redhat.com/projects/ODH/
+4. Trino (Maulik)
+5. User Authentication on ODH + KF on OCP (Ricardo) 
+
 
 ### Monday  May 17th, 2021
 #### Meeting Recording: https://bluejeans.com/s/_aFDJqz682i/
