@@ -15,7 +15,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 -----------------------------
 ## Meetings
 ### Monday  June 14th, 2021
-#### Meeting Recording: TBD
+#### Meeting Recording: https://bluejeans.com/s/NgTrwYdCrT1/
 #### Agenda:
 1. ODH v 1.1.0 release slated for June 17th
 * Waiting on Operator PR: https://github.com/opendatahub-io/opendatahub-operator/pull/126
