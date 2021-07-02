@@ -14,6 +14,14 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 
 -----------------------------
 ## Meetings
+
+### Monday  July 12th, 2021
+#### Meeting Recording: TBD
+#### Agenda:
+1. ODH v1.1.0 update
+2. Machine Learning Exchange (MLX)
+3. ODH UI (Jeff)
+
 ### Monday  June 14th, 2021
 #### Meeting Recording: https://bluejeans.com/s/NgTrwYdCrT1/
 #### Agenda:
