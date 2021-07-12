@@ -18,9 +18,11 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 ### Monday  July 12th, 2021
 #### Meeting Recording: TBD
 #### Agenda:
-1. ODH v1.1.0 update
-2. Machine Learning Exchange (MLX)
-3. ODH UI (Jeff)
+1. ODH v1.1.0 update- Fix for KF 1.3 tag based manifest pull, Release Announcement, Documentation  (Juana)
+2. ODH Component [Contribution Guidelines](https://github.com/opendatahub-io/opendatahub-community/pull/1) (Juana)
+3. ODH Image and Build file [locations](https://github.com/opendatahub-io/odh-images) (Landon) 
+4. Machine Learning Exchange (MLX) (Animesh)
+
 
 ### Monday  June 14th, 2021
 #### Meeting Recording: https://bluejeans.com/s/NgTrwYdCrT1/
