@@ -15,8 +15,13 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 -----------------------------
 ## Meetings
 
-### Monday  July 12th, 2021
+### Monday  August 23rd, 2021
 #### Meeting Recording: TBD
+#### Agenda:
+1. OpenVINO (Ryan)
+
+### Monday  July 12th, 2021
+#### Meeting Recording: https://bluejeans.com/s/5q9U4wtfC46/
 #### Agenda:
 1. ODH v1.1.0 update- Fix for KF 1.3 tag based manifest pull, Release Announcement, Documentation  (Juana)
 2. ODH Component [Contribution Guidelines](https://github.com/opendatahub-io/opendatahub-community/pull/1) (Juana)
