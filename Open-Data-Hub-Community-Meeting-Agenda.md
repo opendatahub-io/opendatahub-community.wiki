@@ -20,6 +20,12 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 #### Agenda:
 1. OpenVINO (Ryan)
 
+### Monday  July 26th, 2021
+#### Meeting Recording: TBD
+#### Agenda:
+1. ODH Q3/Q4 Roadmap (Juana)
+2. ODH UI/UX (Jeff)
+
 ### Monday  July 12th, 2021
 #### Meeting Recording: https://bluejeans.com/s/5q9U4wtfC46/
 #### Agenda:
