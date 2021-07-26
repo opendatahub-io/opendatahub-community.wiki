@@ -21,7 +21,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 1. OpenVINO (Ryan)
 
 ### Monday  July 26th, 2021
-#### Meeting Recording: TBD
+#### Meeting Recording: https://bluejeans.com/s/Hm8z866J_RW/
 #### Agenda:
 1. ODH v1.1.0 update. Release [notes](https://opendatahub.io/news/2021-07-13/odh-release-1.1.0-blog.html) and [blog](https://developers.redhat.com/articles/2021/07/26/open-data-hub-110-provides-new-jupyterhub-capabilities-and-more)
 2. ODH Q3/Q4 Roadmap (Juana)
