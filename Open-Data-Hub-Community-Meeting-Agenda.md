@@ -15,7 +15,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 -----------------------------
 ## Meetings
 
-### Monday  August 23rd, 2021
+### Monday  September 20th, 2021
 #### Meeting Recording: TBD
 #### Agenda:
 1. OpenVINO (Ryan)
