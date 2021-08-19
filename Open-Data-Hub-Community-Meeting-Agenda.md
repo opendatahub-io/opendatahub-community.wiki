@@ -15,10 +15,18 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 -----------------------------
 ## Meetings
 
+
+
 ### Monday  September 20th, 2021
 #### Meeting Recording: TBD
 #### Agenda:
 1. OpenVINO (Ryan)
+
+### Monday  August 23rd, 2021
+#### Meeting Recording: TBD
+#### Agenda:
+1. JupyterHub HA (Maulik)
+2. Project Meteor (Tom/Isabel)
 
 ### Monday  July 26th, 2021
 #### Meeting Recording: https://bluejeans.com/s/Hm8z866J_RW/
