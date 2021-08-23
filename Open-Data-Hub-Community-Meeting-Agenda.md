@@ -25,7 +25,11 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 ### Monday  August 23rd, 2021
 #### Meeting Recording: TBD
 #### Agenda:
-1. JupyterHub HA (Maulik)
+1. ODH Updates: 
+* ODH Community Meeting moved to monthly (Every 3rd Monday)
+* ODH v1.2.0 [tasks](https://issues.redhat.com/browse/ODH-442?jql=labels%20%3D%20ODHv1.2.0) added. Active [Sprint 10](https://issues.redhat.com/secure/RapidBoard.jspa?rapidView=8528&projectKey=ODH&view=detail&selectedIssue=ODH-375).
+* ODH Sprints cadence every 4 weeks. 
+2. JupyterHub HA (Maulik)
 2. Project Meteor (Tom/Isabel)
 
 ### Monday  July 26th, 2021
