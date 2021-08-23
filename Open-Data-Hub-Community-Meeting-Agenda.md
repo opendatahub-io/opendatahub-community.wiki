@@ -29,8 +29,10 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 * ODH Community Meeting moved to monthly (Every 3rd Monday)
 * ODH v1.2.0 [tasks](https://issues.redhat.com/browse/ODH-442?jql=labels%20%3D%20ODHv1.2.0) added. Active [Sprint 10](https://issues.redhat.com/secure/RapidBoard.jspa?rapidView=8528&projectKey=ODH&view=detail&selectedIssue=ODH-375).
 * ODH Sprints cadence every 4 weeks, [calendar](https://calendar.google.com/calendar?cid=cmVkaGF0LmNvbV92bW1pMW5tdHQyZGJjdXVqcmJ1aGo5N2pya0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t). 
+* Where is KF OCP 1.4 stack work happening? https://github.com/opendatahub-io
+* How do I chat with ODH members? On KF Slack channel: platform-openshift
 2. JupyterHub HA (Maulik)
-2. Project Meteor (Tom/Isabel)
+3. Project Meteor (Tom/Isabel)
 
 ### Monday  July 26th, 2021
 #### Meeting Recording: https://bluejeans.com/s/Hm8z866J_RW/
