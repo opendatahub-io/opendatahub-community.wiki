@@ -23,7 +23,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 1. OpenVINO (Ryan)
 
 ### Monday  August 23rd, 2021
-#### Meeting Recording: TBD
+#### Meeting Recording: https://bluejeans.com/s/QtY6Hoy_jIY/
 #### Agenda:
 1. ODH Updates: 
 * ODH Community Meeting moved to monthly (Every 3rd Monday)
