@@ -21,6 +21,7 @@ Edit this Wiki page and place your items under the "Agenda" title for the specif
 #### Meeting Recording: TBD
 #### Agenda:
 1. OpenVINO (Ryan)
+2. Data Governance discussion (Ricardo Martinelli)
 
 ### Monday  August 23rd, 2021
 #### Meeting Recording: https://bluejeans.com/s/QtY6Hoy_jIY/
