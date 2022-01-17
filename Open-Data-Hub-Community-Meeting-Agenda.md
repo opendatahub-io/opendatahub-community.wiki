@@ -10,8 +10,7 @@
 
 ## To Add Agenda Items 
 
-Edit this Wiki page and place your items under the "Agenda" title for the specific meeting. If you do not see an "Edit" button please request access to the Open Data Hub Community project. 
-
+Below is deprecated.  Agenda updates can be made here: https://docs.google.com/document/d/1u6Kwn_uBwrlYnEE1wBkK-7USXCFuD_0IU8gKhGdfuuw/edit#
 -----------------------------
 ## Meetings
 
