@@ -1,12 +1,12 @@
 # Open Data Hub Community Meetings
 
 ## To Join
-1. Video Conferencing using bluejeans: https://bluejeans.com/222067203
+1. Video Conferencing using bluejeans: https://bluejeans.com/563715630/3948
 2. Audio Call:
    * Dial one of the following numbers:
    * 408-915-6466 (United States)
    * For international numbers please visit [bluejeans](https://www.redhat.com/en/conference-numbers)
-   * Enter the meeting ID 222067203 #
+   * Enter the meeting ID 563715630 #
 
 ## To Add Agenda Items 
 
